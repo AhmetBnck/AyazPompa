@@ -1,0 +1,411 @@
+/* ===================================================
+   1400 PX
+=================================================== */
+
+@media(max-width:1400px){
+
+.container{
+
+    width:92%;
+
+}
+
+.hero-left h1{
+
+    font-size:54px;
+
+}
+
+}
+
+
+
+/* ===================================================
+   1200 PX
+=================================================== */
+
+@media(max-width:1200px){
+
+.hero-wrapper{
+
+    grid-template-columns:1fr;
+
+    gap:60px;
+
+}
+
+.about-wrapper{
+
+    grid-template-columns:1fr;
+
+}
+
+.why-wrapper{
+
+    grid-template-columns:1fr;
+
+}
+
+.footer-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.brand-grid{
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+.services-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.reference-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.blog-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.testimonial-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.contact-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.stats-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.feature-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+
+
+/* ===================================================
+   992 PX
+=================================================== */
+
+@media(max-width:992px){
+
+.top-bar{
+
+    display:none;
+
+}
+
+.menu-toggle{
+
+    display:block;
+
+}
+
+nav{
+
+    position:absolute;
+
+    left:0;
+
+    top:85px;
+
+    width:100%;
+
+    background:#103b67;
+
+    display:none;
+
+    flex-direction:column;
+
+    padding:25px;
+
+    gap:20px;
+
+}
+
+nav.active{
+
+    display:flex;
+
+}
+
+.header-button{
+
+    display:none;
+
+}
+
+.hero{
+
+    min-height:auto;
+
+    padding:120px 0 80px;
+
+}
+
+.hero-left{
+
+    text-align:center;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+}
+
+.hero-features{
+
+    grid-template-columns:1fr;
+
+}
+
+.cta-wrapper{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.cta-right{
+
+    justify-content:center;
+
+}
+
+.about-list{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+
+
+/* ===================================================
+   768 PX
+=================================================== */
+
+@media(max-width:768px){
+
+.hero-left h1{
+
+    font-size:40px;
+
+}
+
+.section-title h2{
+
+    font-size:34px;
+
+}
+
+.about-content h2{
+
+    font-size:34px;
+
+}
+
+.brand-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.services-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.reference-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.blog-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.testimonial-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.contact-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.footer-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.stats-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.feature-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.hero-card{
+
+    padding:30px;
+
+}
+
+.about-image{
+
+    height:420px;
+
+}
+
+.why-image{
+
+    height:420px;
+
+}
+
+.whatsapp-fixed{
+
+    width:58px;
+
+    height:58px;
+
+    font-size:28px;
+
+    right:20px;
+
+    bottom:20px;
+
+}
+
+}
+
+
+
+/* ===================================================
+   576 PX
+=================================================== */
+
+@media(max-width:576px){
+
+.hero-left h1{
+
+    font-size:32px;
+
+}
+
+.hero-left p{
+
+    font-size:16px;
+
+}
+
+.btn{
+
+    width:100%;
+
+    margin-bottom:15px;
+
+    text-align:center;
+
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+}
+
+.section-title{
+
+    margin-bottom:50px;
+
+}
+
+.section-title h2{
+
+    font-size:28px;
+
+}
+
+.experience-box{
+
+    position:relative;
+
+    left:auto;
+
+    bottom:auto;
+
+    margin:20px auto 0;
+
+}
+
+.logo{
+
+    font-size:26px;
+
+}
+
+nav{
+
+    top:80px;
+
+}
+
+footer{
+
+    text-align:center;
+
+}
+
+.footer-grid{
+
+    gap:30px;
+
+}
+
+.footer-grid ul{
+
+    padding:0;
+
+}
+
+}
